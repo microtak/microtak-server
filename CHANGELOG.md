@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.18.2](https://github.com/microtak/microtak-server/compare/v0.18.1...v0.18.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump crates flagged by OSV-Scanner ([#31](https://github.com/microtak/microtak-server/issues/31)) ([39838f6](https://github.com/microtak/microtak-server/commit/39838f621914a2212a890c963902fc8f95c13cbe))
+
 ## [0.18.1](https://github.com/microtak/microtak-server/compare/v0.18.0...v0.18.1) (2026-11-02)
 
 
